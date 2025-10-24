@@ -1,0 +1,23 @@
+.container {
+    background-color: var(--white);
+    border-radius: 1rem;
+    padding: 1rem;
+    text-align: center;
+    color: #000;
+}
+.current {
+    font-size: 6rem;
+    font-weight: 900;
+    margin: 0;
+}
+.temperatures {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2rem;
+}
+.temperatures p {
+    font-weight: 900;
+}
+.temperatures span {
+    font-weight: 400;
+}
